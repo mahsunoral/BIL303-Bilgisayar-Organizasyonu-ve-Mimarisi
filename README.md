@@ -6,11 +6,11 @@ Bilgisayar Organizasyonu ve Mimarisi dersi laboratuvar ödevleri. Tasarımlar Sy
 
 | Hafta | Konu | Klasör |
 |-------|------|--------|
-| 10 | 8-Bit Yazmaç (`register_8bit`) ve Program Sayacı (`program_counter`) | [`Hafta10_Register_PC`](Hafta10_Register_PC) |
+| 10. Hafta | 8-Bit Yazmaç (`register_8bit`) ve Program Sayacı (`program_counter`) | [`Hafta-10`](Hafta-10) |
 
-## Hafta 10 – 8-Bit Register ve Program Sayacı
+## 10. Hafta – 8-Bit Register ve Program Sayacı
 
-**Teslim paketi** (`Hafta10_Register_PC/`):
+**Teslim paketi** (`Hafta-10/`):
 
 | Dosya | İçerik |
 |-------|--------|
@@ -38,4 +38,4 @@ Bilgisayar Organizasyonu ve Mimarisi dersi laboratuvar ödevleri. Tasarımlar Sy
 | 75 ns (7. saat vuruşu) | 0 | 1 | 0 | 20 | 21 |
 | 85 ns (8. saat vuruşu) | 0 | 1 | 0 | 20 | 22 |
 
-![EPWave zamanlama diyagramı](Hafta10_Register_PC/epwave_zamanlama_diyagrami.png)
+![EPWave zamanlama diyagramı](Hafta-10/epwave_zamanlama_diyagrami.png)
