@@ -1,39 +1,36 @@
-
 `timescale 1ns/1ps
 
 module register_8bit (
-  input  logic       clk,  
-  input  logic       rst,   
-  input  logic       en,    
-  input  logic [7:0] d,    
-  output logic [7:0] q     
+  input  logic       clk,
+  input  logic       rst,
+  input  logic       en,
+  input  logic [7:0] d,
+  output logic [7:0] q
 );
 
   always_ff @(posedge clk or posedge rst) begin
     if (rst)
-      q <= 8'd0;           
+      q <= 8'd0;
     else if (en)
-      q <= d;               
+      q <= d;
   end
 
 endmodule
 
-
-
 module program_counter (
-  input  logic       clk,        
-  input  logic       rst,        
-  input  logic       en,        
-  input  logic       jump_en,    
-  input  logic [7:0] jump_addr, 
-  output logic [7:0] pc          
+  input  logic       clk,
+  input  logic       rst,
+  input  logic       en,
+  input  logic       jump_en,
+  input  logic [7:0] jump_addr,
+  output logic [7:0] pc
 );
 
-  logic [7:0] pc_plus1;   
-  logic [7:0] pc_next;   
+  logic [7:0] pc_plus1;
+  logic [7:0] pc_next;
 
-  assign pc_plus1 = pc + 8'd1;                         
-  assign pc_next  = jump_en ? jump_addr : pc_plus1;   
+  assign pc_plus1 = pc + 8'd1;
+  assign pc_next  = jump_en ? jump_addr : pc_plus1;
 
   register_8bit u_pc_reg (
     .clk (clk),
